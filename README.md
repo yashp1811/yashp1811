@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Yash Patil, full-stack and AI/ML engineer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Yash Patil, full-stack and AI/ML engineer" width="100%">
 </picture>
 
 I build the whole path from raw market data to the screen a trader uses: data pipelines, prediction models, APIs and dashboards. I'm a Software Development Engineer at Alphashots.ai / Finance-Flash, based in Pune, India.
