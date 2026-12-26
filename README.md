@@ -10,6 +10,16 @@ I build the whole path from raw market data to the screen a trader uses: data pi
 
 ## Featured projects
 
+### [Document Q&A with Citations](https://github.com/yashp1811/document-qa-rag)
+
+Ask questions about your PDFs and get answers that link to the exact page they came from. Runs offline, or with any OpenAI-compatible language model.
+
+- Combines keyword and embedding search, matching on single sentences as well as whole passages
+- Ranks the right passage first for 85% of 7,102 SQuAD test questions, compared with 80% for keyword search alone
+- Tested on every push, with a Docker image and a reproducible benchmark
+
+`Python` `FastAPI` `ONNX Runtime` `SQLite` `Docker`
+
 ### [Lake Pass](https://github.com/yashp1811/lakepass)
 
 A boat-rental marketplace in one Next.js codebase: a booking site, a widget marinas can embed on their own websites, and a dashboard to run the fleet.
