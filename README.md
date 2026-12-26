@@ -1,25 +1,77 @@
-# Hi, I'm Yash Patil
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Yash Patil, full-stack and AI/ML engineer" width="100%">
+</picture>
 
-Full-stack and AI/ML engineer in Pune, India. I work on financial data pipelines, prediction services and the dashboards that put them in front of users.
+I build the whole path from raw market data to the screen a trader uses: data pipelines, prediction models, APIs and dashboards. I'm a Software Development Engineer at Alphashots.ai / Finance-Flash, based in Pune, India.
 
-Currently a Software Development Engineer at Alphashots.ai / Finance-Flash.
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge)](https://yash-portfolio-three-bay.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/yash-udayprakash-patil)
 
-## Selected projects
+## Featured projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [Lake Pass](https://github.com/yashp1811/lakepass) | Boat-rental marketplace with a booking site, an embeddable widget and a marina dashboard | Next.js, TypeScript, PostgreSQL, Drizzle |
-| [Real-Time Signal Generation](https://github.com/yashp1811/Real-Time-Signal-Generation) | Next-day market direction signals from a Transformer and LightGBM ensemble, streamed to a live dashboard | PyTorch, LightGBM, FastAPI, Next.js |
-| [Store Staffing Advisor](https://github.com/yashp1811/revinsight-staffing-advisor) | Regression-based tool that estimates what one more salesperson adds to store sales | Python, pandas, NumPy |
-| [yt-grab](https://github.com/yashp1811/yt-grab) | Dependency-free command-line wrapper for yt-dlp | Node.js |
+### [Lake Pass](https://github.com/yashp1811/lakepass)
 
-## Tools I use
+A boat-rental marketplace in one Next.js codebase: a booking site, a widget marinas can embed on their own websites, and a dashboard to run the fleet.
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **ML and data:** PyTorch, TensorFlow, LightGBM, pandas, NumPy
-- **Backend:** FastAPI, Flask, Node.js, PostgreSQL, MySQL, SQLite
-- **Frontend:** Next.js, React, Tailwind CSS
+- All three share one transactional booking flow with server-side pricing and slot-conflict checks
+- License and insurance details are encrypted at rest with AES-256-GCM
+- Runs locally with no database to install
 
-## Contact
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle` · [Case study](https://yash-portfolio-three-bay.vercel.app/case-studies/lakepass.html)
 
-[Portfolio](https://yash-portfolio-three-bay.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yash-udayprakash-patil)
+### [Real-Time Signal Generation](https://github.com/yashp1811/Real-Time-Signal-Generation)
+
+Next-day direction signals for 8 stocks, indices, currency pairs and commodity funds, streamed to a live dashboard as each one finishes.
+
+- Blends a PatchTST-style Transformer with LightGBM, weighted per instrument
+- Tested on 2024–2025 data held out from training, with results reported against simple baselines, including where the model loses
+- Concurrent inference runs a batch about 1.6× faster than one at a time
+
+`PyTorch` `LightGBM` `FastAPI` `Next.js`
+
+### [Store Staffing Advisor](https://github.com/yashp1811/revinsight-staffing-advisor)
+
+Tells a shop owner whether to add, keep or drop a salesperson, based on what one more person adds to total sales rather than what they ring up themselves.
+
+- Regression that controls for season and trend, with a 95% confidence interval
+- Compares the result with the break-even cost of a seat and forecasts the next 6 months
+
+`Python` `pandas` `NumPy`
+
+## Professional work
+
+| Case study | What I built |
+| --- | --- |
+| [Algo trading server](https://yash-portfolio-three-bay.vercel.app/case-studies/algo-trading-server.html) | Python backend for MetaTrader 5 covering 50+ instruments. Moving price history to HDF5 made loading 65% faster. |
+| [Finance-Flash dashboards](https://yash-portfolio-three-bay.vercel.app/case-studies/finance-flash-dashboard.html) | Next.js market charts with signal overlays, connected to Flask prediction APIs. |
+| [Index movement models](https://yash-portfolio-three-bay.vercel.app/case-studies/lstm-stock-prediction.html) | LSTM pipeline for NIFTY50 and NIFTYBANK, from raw prices to saved models. |
+
+## Tech stack
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-475569)
+
+**Machine learning and data**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+
+**Backend**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3B3B3B?logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3C873A?logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+
+**Frontend and tools**<br>
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
