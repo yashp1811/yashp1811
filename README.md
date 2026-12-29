@@ -10,6 +10,16 @@ I build the whole path from raw market data to the screen a trader uses: data pi
 
 ## Featured projects
 
+### [skill-payback](https://github.com/yashp1811/skill-payback)
+
+Shows developers where their Claude Code money goes, and tests whether a skill that promises savings really delivers them.
+
+- Runs the same tasks with and without a skill, then reports the cost change with a 95% confidence interval and a quality check
+- Statistics checked on 48,000 simulated comparisons with a known answer
+- Tested end to end against the real Claude Code, on Linux, macOS and Windows
+
+`Python` `Statistics` `Claude Code plugin` `GitHub Actions`
+
 ### [Document Q&A with Citations](https://github.com/yashp1811/document-qa-rag)
 
 Ask questions about your PDFs and get answers that link to the exact page they came from. Runs offline, or with any OpenAI-compatible language model.
