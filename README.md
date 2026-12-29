@@ -20,6 +20,16 @@ Shows developers where their Claude Code money goes, and tests whether a skill t
 
 `Python` `Statistics` `Claude Code plugin` `GitHub Actions`
 
+### [Tech in 60](https://github.com/yashp1811/tech-in-60)
+
+Tech news videos under 60 seconds with every number sourced, plus the open-source Claude Code skill that makes them.
+
+- Finds news, checks facts, writes the script, records the voice and draws the video
+- Refuses to render if a number on screen or in the narration has no source
+- Tested on Windows, macOS and Linux, including a full render on Windows
+
+`Python` `Text-to-speech` `Skia` `FFmpeg` `Claude Code plugin`
+
 ### [Document Q&A with Citations](https://github.com/yashp1811/document-qa-rag)
 
 Ask questions about your PDFs and get answers that link to the exact page they came from. Runs offline, or with any OpenAI-compatible language model.
