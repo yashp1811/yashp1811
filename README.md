@@ -16,7 +16,7 @@ Shows developers where their Claude Code money goes, and tests whether a skill t
 
 - Runs the same tasks with and without a skill, then reports the cost change with a 95% confidence interval and a quality check
 - Statistics checked on 48,000 simulated comparisons with a known answer
-- Tested end to end against the real Claude Code, on Linux, macOS and Windows
+- Tested end to end against the real Claude Code with a simulated API
 
 `Python` `Statistics` `Claude Code plugin` `GitHub Actions`
 
